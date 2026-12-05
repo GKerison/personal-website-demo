@@ -1,17 +1,50 @@
-import { Geist, Geist_Mono, Outfit, Oxanium } from "next/font/google"
+import type { Metadata } from "next"
+import { Inter, Newsreader } from "next/font/google"
 
 import "./globals.css"
-import { ThemeProvider } from "@/components/theme-provider"
-import { cn } from "@/lib/utils";
+import { cn } from "@/lib/utils"
+import { site } from "@/content/site"
 
-const oxaniumHeading = Oxanium({subsets:['latin'],variable:'--font-heading'});
-
-const outfit = Outfit({subsets:['latin'],variable:'--font-sans'})
-
-const fontMono = Geist_Mono({
+const newsreader = Newsreader({
   subsets: ["latin"],
-  variable: "--font-mono",
+  display: "swap",
+  style: ["normal", "italic"],
+  weight: ["200", "300", "400", "500"],
+  variable: "--font-heading",
 })
+
+const inter = Inter({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-sans",
+})
+
+const description =
+  "Portfolio of a photographer working across portraits, editorial stories and landscape — available for commissions and portrait sittings."
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://example.com"),
+  title: {
+    default: `${site.name} — ${site.role}`,
+    template: `%s — ${site.name}`,
+  },
+  description,
+  openGraph: {
+    type: "website",
+    title: `${site.name} — ${site.role}`,
+    description,
+    siteName: site.name,
+    locale: "en_GB",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${site.name} — ${site.role}`,
+    description,
+  },
+  icons: {
+    icon: "/favicon.ico",
+  },
+}
 
 export default function RootLayout({
   children,
@@ -21,12 +54,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      suppressHydrationWarning
-      className={cn("antialiased", fontMono.variable, "font-sans", outfit.variable, oxaniumHeading.variable)}
+      className={cn("antialiased", inter.variable, newsreader.variable)}
     >
-      <body>
-        <ThemeProvider>{children}</ThemeProvider>
-      </body>
+      <body>{children}</body>
     </html>
   )
 }
