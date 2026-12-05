@@ -102,6 +102,9 @@ export function WorkGallery() {
       <dialog
         ref={dialogRef}
         onClose={close}
+        onClick={(event) => {
+          if (event.target === event.currentTarget) close()
+        }}
         aria-label="Selected work viewer"
         className="w-full max-w-[min(92vw,1200px)] bg-transparent p-0 text-background backdrop:bg-foreground/85 backdrop:backdrop-blur-sm"
       >
