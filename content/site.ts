@@ -51,81 +51,94 @@ export type Work = {
 }
 
 /**
- * [placeholder] every image below is a generated placeholder.
- * Replace the files in /public/work (same filenames, any size) or point `src`
- * at your own photos. Update `width`/`height` to the real pixel dimensions.
+ * Photographs are free stock images from Unsplash, used while the site is a
+ * demo. Replace them with your own work before publishing — see README.md.
+ * Unsplash License: https://unsplash.com/license
  */
 export const works: Work[] = [
   {
     id: "work-01",
-    src: "/work/frame-01.svg",
+    src: "/work/work-01.jpg",
     width: 2000,
     height: 1333,
-    alt: "Placeholder for a landscape photograph — replace with your own work.",
+    alt: "Snow-covered mountains reflected in a still lake beneath a cloudy sky.",
     title: "Frame 01",
     category: "Landscape",
     span: "lg:col-span-12",
   },
   {
     id: "work-02",
-    src: "/work/frame-02.svg",
+    src: "/work/work-02.jpg",
     width: 1600,
     height: 2000,
-    alt: "Placeholder for a portrait photograph — replace with your own work.",
+    alt: "Portrait of a woman looking towards the camera.",
     title: "Frame 02",
     category: "Portrait",
     span: "lg:col-span-6",
   },
   {
     id: "work-03",
-    src: "/work/frame-03.svg",
+    src: "/work/work-03.jpg",
     width: 1600,
     height: 2000,
-    alt: "Placeholder for a portrait photograph — replace with your own work.",
+    alt: "Close portrait of a man against a plain background.",
     title: "Frame 03",
     category: "Portrait",
     span: "lg:col-span-6",
   },
   {
     id: "work-04",
-    src: "/work/frame-04.svg",
+    src: "/work/work-04.jpg",
     width: 2000,
     height: 1333,
-    alt: "Placeholder for an editorial photograph — replace with your own work.",
+    alt: "Street-style editorial photograph of a person carrying shopping bags and wearing sunglasses.",
     title: "Frame 04",
     category: "Editorial",
     span: "lg:col-span-7",
   },
   {
     id: "work-05",
-    src: "/work/frame-05.svg",
+    src: "/work/work-05.jpg",
     width: 1600,
     height: 1600,
-    alt: "Placeholder for a detail photograph — replace with your own work.",
+    alt: "A cup of coffee on a wooden table, seen from above.",
     title: "Frame 05",
     category: "Detail",
     span: "lg:col-span-5",
   },
   {
     id: "work-06",
-    src: "/work/frame-06.svg",
+    src: "/work/work-06.jpg",
     width: 1600,
     height: 2000,
-    alt: "Placeholder for a portrait photograph — replace with your own work.",
+    alt: "A person standing by the ocean under a wide blue sky.",
     title: "Frame 06",
     category: "Portrait",
     span: "lg:col-span-5",
   },
   {
     id: "work-07",
-    src: "/work/frame-07.svg",
+    src: "/work/work-07.jpg",
     width: 2000,
     height: 1333,
-    alt: "Placeholder for a landscape photograph — replace with your own work.",
+    alt: "Waves breaking on a beach at dusk.",
     title: "Frame 07",
     category: "Landscape",
     span: "lg:col-span-7 lg:self-end",
   },
+]
+
+/** Source of each stock photograph, for the credit notes in README.md. */
+export const photoCredits = [
+  { file: "hero.jpg", source: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d" },
+  { file: "work-01.jpg", source: "https://images.unsplash.com/photo-1454496522488-7a8e488e8606" },
+  { file: "work-02.jpg", source: "https://images.unsplash.com/photo-1494790108377-be9c29b29330" },
+  { file: "work-03.jpg", source: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d" },
+  { file: "work-04.jpg", source: "https://images.unsplash.com/photo-1483985988355-763728e1935b" },
+  { file: "work-05.jpg", source: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085" },
+  { file: "work-06.jpg", source: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f" },
+  { file: "work-07.jpg", source: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e" },
+  { file: "about.jpg", source: "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4" },
 ]
 
 export type Tier = {

@@ -73,8 +73,8 @@ export default function Page() {
             <figure className="lg:col-span-5">
               <div className="relative aspect-[4/5] overflow-hidden bg-muted">
                 <Image
-                  src="/work/frame-09.svg"
-                  alt="Placeholder for a portrait photograph — replace with your own work."
+                  src="/work/hero.jpg"
+                  alt="Portrait of a man in a scarf, photographed in soft available light."
                   fill
                   priority
                   sizes="(min-width: 1024px) 460px, 100vw"
@@ -113,16 +113,14 @@ export default function Page() {
             <figure className="lg:col-span-5">
               <div className="relative aspect-square overflow-hidden bg-muted">
                 <Image
-                  src="/work/frame-08.svg"
-                  alt="Placeholder for a photograph of the photographer at work — replace with your own image."
+                  src="/work/about.jpg"
+                  alt="A photographer standing on a rocky hillside at dusk."
                   fill
                   sizes="(min-width: 1024px) 460px, 100vw"
                   className="object-cover"
                 />
               </div>
-              <figcaption className="mt-3 label">
-                In the field — replace with a photograph of yourself
-              </figcaption>
+              <figcaption className="mt-3 label">In the field</figcaption>
             </figure>
 
             <div className="lg:col-span-6 lg:col-start-7">
